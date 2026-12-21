@@ -1,0 +1,27 @@
+[
+  {
+    "id": "D01",
+    "title": "Annual Leave Policy",
+    "text": "Permanent employees receive 21 days of paid annual leave per calendar year. Employees may carry forward a maximum of 5 unused days to the following year. Annual leave requires manager approval."
+  },
+  {
+    "id": "D02",
+    "title": "Expense Reimbursement Policy",
+    "text": "Employees must submit expense claims within 30 days of purchase. Claims exceeding USD 500 require finance manager approval. Original receipts are mandatory."
+  },
+  {
+    "id": "D03",
+    "title": "Remote Working Policy",
+    "text": "Employees may work remotely up to 3 days per week. Remote working arrangements require approval from the department manager."
+  },
+  {
+    "id": "D04",
+    "title": "Medical Insurance Policy",
+    "text": "Permanent employees receive medical insurance coverage up to USD 10000 annually. The insurance plan includes spouses and dependent children."
+  },
+  {
+    "id": "D05",
+    "title": "Probation Policy",
+    "text": "New employees have a probation period of 6 months. The probation period may be extended by a maximum of 3 months following a performance review."
+  }
+]

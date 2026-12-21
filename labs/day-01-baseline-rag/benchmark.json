@@ -1,0 +1,29 @@
+[
+  {
+    "k": 1,
+    "recall_at_k": 1.0,
+    "mrr_at_k": 1.0,
+    "avg_retrieval_latency_ms": 4.45,
+    "avg_context_tokens": 40,
+    "answerable_questions": 1,
+    "total_questions": 8
+  },
+  {
+    "k": 2,
+    "recall_at_k": 1.0,
+    "mrr_at_k": 1.0,
+    "avg_retrieval_latency_ms": 3.46,
+    "avg_context_tokens": 66,
+    "answerable_questions": 1,
+    "total_questions": 8
+  },
+  {
+    "k": 3,
+    "recall_at_k": 1.0,
+    "mrr_at_k": 1.0,
+    "avg_retrieval_latency_ms": 3.41,
+    "avg_context_tokens": 99,
+    "answerable_questions": 1,
+    "total_questions": 8
+  }
+]

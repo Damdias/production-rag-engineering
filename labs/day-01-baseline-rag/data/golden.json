@@ -1,0 +1,50 @@
+[
+  {
+    "id": "Q01",
+    "question": "How many days of annual leave do employees receive?",
+    "relevant_ids": ["D01"],
+    "expected_answer": "21 days"
+  },
+  {
+    "id": "Q02",
+    "question": "How much unused vacation can I carry into next year?",
+    "relevant_ids": ["D01"],
+    "expected_answer": "5 days"
+  },
+  {
+    "id": "Q03",
+    "question": "What is the deadline for submitting an expense claim?",
+    "relevant_ids": ["D02"],
+    "expected_answer": "30 days"
+  },
+  {
+    "id": "Q04",
+    "question": "Can I work from home three days each week?",
+    "relevant_ids": ["D03"],
+    "expected_answer": "Yes, with manager approval"
+  },
+  {
+    "id": "Q05",
+    "question": "Does health insurance cover my children?",
+    "relevant_ids": ["D04"],
+    "expected_answer": "Yes, dependent children"
+  },
+  {
+    "id": "Q06",
+    "question": "How long is the initial trial period for a new employee?",
+    "relevant_ids": ["D05"],
+    "expected_answer": "6 months"
+  },
+  {
+    "id": "Q07",
+    "question": "What are the approval requirements for annual leave and expense claims above 500 dollars?",
+    "relevant_ids": ["D01", "D02"],
+    "expected_answer": "Manager approval for leave and finance manager approval for claims above USD 500"
+  },
+  {
+    "id": "Q08",
+    "question": "What is the company pension contribution rate?",
+    "relevant_ids": [],
+    "expected_answer": null
+  }
+]
