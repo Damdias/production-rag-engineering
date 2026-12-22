@@ -3,48 +3,175 @@
     "id": "Q01",
     "question": "How many days of annual leave do employees receive?",
     "relevant_ids": ["D01"],
-    "expected_answer": "21 days"
+    "expected_answer": "21 days",
+    "category":"direct"
   },
   {
     "id": "Q02",
     "question": "How much unused vacation can I carry into next year?",
     "relevant_ids": ["D01"],
-    "expected_answer": "5 days"
+    "expected_answer": "5 days",
+    "category":"paraphrase"
   },
   {
     "id": "Q03",
     "question": "What is the deadline for submitting an expense claim?",
     "relevant_ids": ["D02"],
-    "expected_answer": "30 days"
+    "expected_answer": "30 days",
+    "category":"direct"
   },
   {
     "id": "Q04",
     "question": "Can I work from home three days each week?",
     "relevant_ids": ["D03"],
-    "expected_answer": "Yes, with manager approval"
+    "expected_answer": "Yes, department manager approval",
+    "category":"boundary"
   },
   {
     "id": "Q05",
     "question": "Does health insurance cover my children?",
     "relevant_ids": ["D04"],
-    "expected_answer": "Yes, dependent children"
+    "expected_answer": "Yes, dependent children",
+    "category":"direct"
   },
   {
     "id": "Q06",
     "question": "How long is the initial trial period for a new employee?",
     "relevant_ids": ["D05"],
-    "expected_answer": "6 months"
+    "expected_answer": "6 months",
+    "category":"paraphrase"
   },
   {
     "id": "Q07",
     "question": "What are the approval requirements for annual leave and expense claims above 500 dollars?",
     "relevant_ids": ["D01", "D02"],
-    "expected_answer": "Manager approval for leave and finance manager approval for claims above USD 500"
+    "expected_answer": "Manager approval for leave and finance manager approval for claims above USD 500",
+    "category":"multi_document"
   },
   {
     "id": "Q08",
     "question": "What is the company pension contribution rate?",
     "relevant_ids": [],
-    "expected_answer": null
+    "expected_answer": null,
+    "category":"unanswerable"
+  },
+   {
+    "id": "Q09",
+    "question": "What is the annual medical insurance coverage limit for permanent employees?",
+    "relevant_ids": ["D04"],
+    "expected_answer": "USD 10000 annually",
+    "category": "direct"
+  },
+  {
+    "id": "Q10",
+    "question": "What supporting evidence is mandatory for expense reimbursement?",
+    "relevant_ids": ["D02"],
+    "expected_answer": "Original receipts",
+    "category": "direct"
+  },
+  {
+    "id": "Q11",
+    "question": "Can my husband or wife be included in my health plan?",
+    "relevant_ids": ["D04"],
+    "expected_answer": "Yes, spouses are included",
+    "category": "paraphrase"
+  },
+  {
+    "id": "Q12",
+    "question": "How much longer can the company keep me on trial after reviewing my performance?",
+    "relevant_ids": ["D05"],
+    "expected_answer": "Up to 3 additional months",
+    "category": "paraphrase"
+  },
+  {
+    "id": "Q13",
+    "question": "How often can I do my job away from the office?",
+    "relevant_ids": ["D03"],
+    "expected_answer": "Up to 3 days per week with department manager approval",
+    "category": "paraphrase"
+  },
+  {
+    "id": "Q14",
+    "question": "How many annual leave days do permanent employees receive and how many days per week can they work remotely?",
+    "relevant_ids": ["D01", "D03"],
+    "expected_answer": "21 days of annual leave and up to 3 remote working days per week",
+    "category": "multi_document"
+  },
+  {
+    "id": "Q15",
+    "question": "What are the expense submission deadline and the initial probation duration?",
+    "relevant_ids": ["D02", "D05"],
+    "expected_answer": "30 days from purchase and 6 months respectively",
+    "category": "multi_document"
+  },
+  {
+    "id": "Q16",
+    "question": "What approvals are required for remote working and an expense claim of USD 600?",
+    "relevant_ids": ["D03", "D02"],
+    "expected_answer": "Department manager approval for remote working and finance manager approval for the expense claim",
+    "category": "multi_document"
+  },
+  {
+    "id": "Q17",
+    "question": "What are the annual leave entitlement, annual medical insurance limit and initial probation duration?",
+    "relevant_ids": ["D01", "D04", "D05"],
+    "expected_answer": "21 days, USD 10000 annually and 6 months respectively",
+    "category": "multi_document"
+  },
+  {
+    "id": "Q18",
+    "question": "Does an expense claim of exactly USD 500 trigger the finance manager approval rule?",
+    "relevant_ids": ["D02"],
+    "expected_answer": "No, the stated rule applies only to claims exceeding USD 500",
+    "category": "boundary"
+  },
+  {
+    "id": "Q19",
+    "question": "Can I carry forward 6 unused annual leave days?",
+    "relevant_ids": ["D01"],
+    "expected_answer": "No, the maximum is 5 days",
+    "category": "boundary"
+  },
+  {
+    "id": "Q20",
+    "question": "Can I work remotely 4 days per week under the stated policy?",
+    "relevant_ids": ["D03"],
+    "expected_answer": "No, the stated maximum is 3 days per week",
+    "category": "boundary"
+  },
+  {
+    "id": "Q21",
+    "question": "What is the maximum total probation duration if the full extension is applied?",
+    "relevant_ids": ["D05"],
+    "expected_answer": "9 months, with the extension following a performance review",
+    "category": "boundary"
+  },
+  {
+    "id": "Q22",
+    "question": "How many days of paid maternity leave are provided?",
+    "relevant_ids": [],
+    "expected_answer": null,
+    "category": "unanswerable"
+  },
+  {
+    "id": "Q23",
+    "question": "What is the medical insurance deductible per claim?",
+    "relevant_ids": [],
+    "expected_answer": null,
+    "category": "unanswerable"
+  },
+  {
+    "id": "Q24",
+    "question": "What is the reimbursement rate per kilometre for business travel?",
+    "relevant_ids": [],
+    "expected_answer": null,
+    "category": "unanswerable"
+  },
+  {
+    "id": "Q25",
+    "question": "What is the required notice period when resigning?",
+    "relevant_ids": [],
+    "expected_answer": null,
+    "category": "unanswerable"
   }
 ]
