@@ -1,35 +1,35 @@
 [
   {
     "k": 1,
-    "recall_at_k": 0.9286,
-    "mrr_at_k": 1.0,
-    "avg_retrieval_latency_ms": 3.67,
-    "avg_context_tokens": 32.38,
-    "answerable_questions": 7,
-    "unanswerable_questions": 1,
-    "processed_questions": 8,
-    "total_questions": 8
+    "recall_at_k": 0.8167,
+    "mrr_at_k": 0.95,
+    "avg_retrieval_latency_ms": 4.29,
+    "avg_context_tokens": 33.48,
+    "answerable_questions": 20,
+    "unanswerable_questions": 5,
+    "processed_questions": 25,
+    "total_questions": 25
   },
   {
     "k": 3,
     "recall_at_k": 1.0,
-    "mrr_at_k": 1.0,
-    "avg_retrieval_latency_ms": 3.41,
-    "avg_context_tokens": 98.62,
-    "answerable_questions": 7,
-    "unanswerable_questions": 1,
-    "processed_questions": 8,
-    "total_questions": 8
+    "mrr_at_k": 0.975,
+    "avg_retrieval_latency_ms": 3.67,
+    "avg_context_tokens": 98.72,
+    "answerable_questions": 20,
+    "unanswerable_questions": 5,
+    "processed_questions": 25,
+    "total_questions": 25
   },
   {
     "k": 5,
     "recall_at_k": 1.0,
-    "mrr_at_k": 1.0,
-    "avg_retrieval_latency_ms": 3.49,
+    "mrr_at_k": 0.975,
+    "avg_retrieval_latency_ms": 3.68,
     "avg_context_tokens": 159,
-    "answerable_questions": 7,
-    "unanswerable_questions": 1,
-    "processed_questions": 8,
-    "total_questions": 8
+    "answerable_questions": 20,
+    "unanswerable_questions": 5,
+    "processed_questions": 25,
+    "total_questions": 25
   }
 ]
