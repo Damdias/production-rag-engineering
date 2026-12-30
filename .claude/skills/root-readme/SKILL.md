@@ -5,7 +5,7 @@ description: Update the root README.md so it lists and links every finished lab 
 
 # Root README
 
-The root `README.md` is the front page of the repo. It says what the project is, how to set it up, and where each lab's instructions are. Lab details belong in the lab's own README.
+The root `README.md` is the front page of the repo. It says what the project is, how to set it up, what each lab does, and where the full instructions are. The root holds a short summary of each lab; full details belong in the lab's own README.
 
 ## Find the labs
 
@@ -19,8 +19,9 @@ List `labs/day-*/` and check which have a `README.md`.
 
 1. Title and one or two sentences on the project.
 2. **Labs** table: day, linked lab name, what you build, what you need beyond `uv sync`. Order by day.
-3. **Getting started**: prerequisites, `uv sync`, and the `.env` variables named in `.env.example`, with no values from `.env`.
-4. **Running tests**: one working command for each lab that has tests.
+3. **Lab summaries**: one `## Day NN: <name>` section per linked lab, at most about 12 lines: the goal, the main points, one command to try it with the expected result, and a link to the lab README. Rewrite a summary whenever its lab README changes.
+4. **Getting started**: prerequisites, `uv sync`, and the `.env` variables named in `.env.example`, with no values from `.env`.
+5. **Running tests**: one working command for each lab that has tests.
 
 Add nothing about labs or folders that have no content yet. Keep any other section the author wrote.
 
@@ -28,6 +29,6 @@ Add nothing about labs or folders that have no content yet. Keep any other secti
 
 - Every relative link points to a file that exists.
 - Every command runs from the repo root, or is marked as not verified. Do not run commands that call a paid API or overwrite committed results without asking.
-- Each table row matches what the lab's README says.
+- Each table row and lab summary matches what the lab's README says, and every linked lab has both.
 
 Then tell the user which labs you linked, which have no README, and anything you moved.
