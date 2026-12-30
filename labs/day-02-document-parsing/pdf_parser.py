@@ -16,14 +16,18 @@ from parsers import ParseError
 class PdfParser:
     max_bytes = 10 * 1024 * 1024
     max_pages = 100
+    allow_empty: bool = False
 
-    def __init__(self, mode: Literal["plain", "layout"] = "plain"):
+    def __init__(
+        self, mode: Literal["plain", "layout"] = "plain", allow_empty: bool = False
+    ):
 
         if mode not in ("plain", "layout"):
             raise ValueError("Unsupported extraction mode")
 
         self.mode = mode
         self.version = f"pdf-v1:pypdf-{pypdf.__version__}:{mode}"
+        self.allow_empty = allow_empty
 
     def parse(self, path: Path, source: SourceRef) -> ParsedDocument:
         try:
@@ -51,6 +55,7 @@ class PdfParser:
                     ordinal=index,
                     page_number=index + 1,
                     text=page.extract_text(extraction_mode=self.mode) or "",
+                    has_images=bool(len(page.images)),
                 )
                 for index, page in enumerate(reader.pages)
             )
@@ -58,7 +63,8 @@ class PdfParser:
             raise ParseError("Unable to parse PDF") from exc
 
         if not any(section.text.strip() for section in sections):
-            raise ParseError("No extractable text: OCR may be required")
+            if not self.allow_empty:
+                raise ParseError("No extractable text: OCR may be required")
 
         return ParsedDocument(
             source=source,

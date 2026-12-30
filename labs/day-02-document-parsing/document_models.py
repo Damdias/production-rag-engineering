@@ -15,6 +15,10 @@ class DocumentSection:
     page_number: int | None = None
     heading: str | None = None
 
+    has_images: bool | None = None
+    extraction_method: str = "native"
+    ocr_profile: str | None = None
+
 
 @dataclass(frozen=True)
 class ParsedDocument:
@@ -23,3 +27,5 @@ class ParsedDocument:
     content_hash: str
     parser_version: str
     sections: tuple[DocumentSection, ...]
+
+    warnings: tuple[str, ...] = ()

@@ -89,14 +89,17 @@ class DocxParser:
                     "_rels/.rels",
                     "word/document.xml",
                 }
-
+                has_media = any(
+                    entry.filename.startswith("word/media") and not entry.is_dir()
+                    for entry in entries
+                )
                 if not required.issubset(archive.namelist()):
                     raise ParseError("Invalid DOCX package")
 
             document = Document(BytesIO(raw))
 
             sections = self.extract_sections(document)
-
+            warnings = ("DOCX_EMBEDDED_MEDIA",) if has_media else ()
         except (
             BadZipFile,
             PackageNotFoundError,
@@ -111,6 +114,8 @@ class DocxParser:
 
         if not sections:
             raise ParseError("No extractable text")
+        if not sections and not warnings:
+            raise ParseError("No extractable content")
 
         return ParsedDocument(
             source=source,
@@ -121,6 +126,7 @@ class DocxParser:
             content_hash=sha256(raw).hexdigest(),
             parser_version=self.version,
             sections=tuple(sections),
+            warnings=warnings,
         )
 
     @staticmethod
